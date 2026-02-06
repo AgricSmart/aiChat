@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+
+
+ :root { 
+   --primary-blue: #002C5B;
+  --accent-green: #9DC644;
+  --light-blue: #4AA0D8; 
+   } 
+
+
+/* body { */
+  /* font-family: 'Montserrat', sans-serif; */
+  /* -webkit-font-smoothing: antialiased; */
+  /* -moz-osx-font-smoothing: grayscale; */
+  
+/* } */

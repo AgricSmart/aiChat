@@ -1,0 +1,120 @@
+.bar-carousel {
+    width: 100%;
+    max-width: 450px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    margin-top: 2rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+  }
+  
+  .bar-carousel:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .carousel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .carousel-header h3 {
+    font-size: 1.2rem;
+    color: #000000;
+    text-transform: uppercase;
+    font-weight: bolder;
+    letter-spacing: 1px;
+    margin: 0;
+  }
+  
+  .carousel-controls {
+    display: flex;
+    gap: 0.5rem;
+  }
+  
+  .control-button {
+    background-color: white;
+    border: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #9DC644;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  .control-button:hover {
+    background-color: #9DC644;
+    color: white;
+    transform: scale(1.05);
+  }
+  
+  .carousel-track {
+    position: relative;
+    height: 150px;
+    overflow: hidden;
+  }
+  
+  .carousel-item {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #9DC644;
+    height: 100%;
+    box-sizing: border-box;
+  }
+  
+  .carousel-item h4 {
+    font-size: 1.25rem;
+    color: rgb(3, 3, 43);
+    margin: 0 0 0.75rem 0;
+    font-weight: 600;
+  }
+  
+  .carousel-item p {
+    font-size: 0.95rem;
+    color: #000000;
+    line-height: 1.6;
+    margin: 0;
+  }
+  
+  .carousel-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+  }
+  
+  .indicator {
+    width: 30px;
+    height: 4px;
+    background-color: #ddd;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .indicator.active {
+    background-color: #9DC644;
+    width: 40px;
+  }
+  
+  @media (max-width: 768px) {
+    .bar-carousel {
+      max-width: 100%;
+      margin-bottom: 2rem;
+    }
+    
+    .carousel-track {
+      height: auto;
+      min-height: 150px;
+    }
+  }
